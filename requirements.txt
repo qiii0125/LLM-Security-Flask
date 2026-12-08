@@ -1,0 +1,10 @@
+<<<<<<< HEAD
+﻿flask
+requests
+markupsafe
+flask-limiter
+=======
+Flask
+requests
+MarkupSafe
+>>>>>>> ff2236cc2f1583e20a50d2462d5ea4b67199847b
